@@ -1,0 +1,1684 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Grid Container */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "header header"
+        "main sidebar";
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Grid Areas */
+.header {
+    grid-area: header;
+    background-color: #3a3a3a;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+.main {
+    grid-area: main;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: white;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    align-self: start;
+}
+
+/* Article Styles */
+.article {
+    background-color: white;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.article h2 {
+    margin-bottom: 15px;
+    color: #2c2c2c;
+    font-size: 1.5rem;
+}
+
+.article p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    color: #2c2c2c;
+    font-size: 1.3rem;
+}
+
+.sidebar p {
+    color: #666;
+}
+
+/* Responsive Design with Media Queries */
+
+/* Tablet View */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "main"
+            "sidebar";
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .article h2 {
+        font-size: 1.3rem;
+    }
+
+    .sidebar {
+        margin-top: 0;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    .container {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 1.3rem;
+    }
+
+    .article,
+    .sidebar {
+        padding: 20px;
+    }
+
+    .article h2 {
+        font-size: 1.2rem;
+    }
+
+    .sidebar h3 {
+        font-size: 1.1rem;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 2: Product Showcase */
+/* ============================================ */
+
+.product-showcase {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.showcase-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Product Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Product Card */
+.product-card {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+    margin-bottom: 20px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e8e8e8;
+    border-radius: 8px;
+}
+
+.placeholder-img {
+    font-size: 5rem;
+}
+
+.product-name {
+    font-size: 1.5rem;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.product-description {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.product-price {
+    font-size: 1.8rem;
+    color: #27ae60;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn-buy {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+}
+
+.btn-buy:hover {
+    background-color: #2980b9;
+}
+
+/* Responsive Product Showcase */
+
+/* Tablet View */
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .showcase-title {
+        font-size: 2rem;
+    }
+
+    .product-card {
+        padding: 20px;
+    }
+
+    .product-image {
+        height: 150px;
+    }
+
+    .placeholder-img {
+        font-size: 4rem;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .product-showcase {
+        padding: 30px 15px;
+        margin: 20px 10px;
+    }
+
+    .showcase-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    .product-name {
+        font-size: 1.3rem;
+    }
+
+    .product-price {
+        font-size: 1.5rem;
+    }
+
+    .btn-buy {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 3: Responsive Photo Gallery */
+/* ============================================ */
+
+.photo-gallery {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+}
+
+.gallery-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 200px;
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+.photo-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.photo-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.photo-label {
+    font-size: 1.2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Grid Spanning - Featured Items */
+
+/* Item spans 2 columns and 2 rows */
+.item-large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* Item spans 2 columns */
+.item-wide {
+    grid-column: span 2;
+}
+
+/* Item spans 2 rows */
+.item-tall {
+    grid-row: span 2;
+}
+
+/* Responsive Photo Gallery */
+
+/* Tablet View */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 180px;
+        gap: 12px;
+    }
+
+    .gallery-title {
+        font-size: 2rem;
+    }
+
+    .photo-icon {
+        font-size: 2.5rem;
+    }
+
+    .photo-label {
+        font-size: 1rem;
+    }
+
+    /* Adjust spanning for smaller screens */
+    .item-large {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 150px;
+        gap: 10px;
+    }
+
+    .photo-gallery {
+        padding: 30px 15px;
+        margin: 20px 10px;
+    }
+
+    .gallery-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    .photo-icon {
+        font-size: 2rem;
+    }
+
+    .photo-label {
+        font-size: 0.9rem;
+    }
+
+    /* Single column span on mobile */
+    .item-large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .item-wide {
+        grid-column: span 2;
+    }
+
+    .item-tall {
+        grid-row: span 1;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 4: Dashboard Layout */
+/* ============================================ */
+
+.dashboard-wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Dashboard Grid */
+.dashboard {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    min-height: 600px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    grid-area: header;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-header h1 {
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+/* Dashboard Sidebar - Using Flexbox for content */
+.dashboard-sidebar {
+    grid-area: sidebar;
+    grid-column: 1;
+    grid-row: 2;
+    background-color: #34495e;
+    padding: 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.nav-item {
+    padding: 20px 25px;
+    color: #ecf0f1;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-item:hover {
+    background-color: #2c3e50;
+}
+
+.nav-item.active {
+    background-color: #1abc9c;
+    border-left: 4px solid #16a085;
+}
+
+.nav-icon {
+    font-size: 1.3rem;
+}
+
+/* Dashboard Main Content - Using Flexbox for cards */
+.dashboard-main {
+    grid-area: main;
+    grid-column: 2;
+    grid-row: 2;
+    padding: 30px;
+    background-color: #ecf0f1;
+}
+
+.dashboard-main h2 {
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 1.8rem;
+}
+
+.content-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.content-card {
+    flex: 1;
+    min-width: 250px;
+    background-color: #bdc3c7;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-card h3 {
+    color: #2c3e50;
+    font-size: 1.2rem;
+}
+
+/* Dashboard Footer */
+.dashboard-footer {
+    grid-area: footer;
+    grid-column: 1 / -1;
+    grid-row: 3;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-footer p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Responsive Dashboard */
+
+/* Tablet View */
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 150px 1fr;
+    }
+
+    .dashboard-sidebar {
+        padding: 0;
+    }
+
+    .nav-item {
+        padding: 15px;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 0.85rem;
+    }
+
+    .nav-icon {
+        font-size: 1.5rem;
+    }
+
+    .dashboard-main {
+        padding: 20px;
+    }
+
+    .content-cards {
+        flex-direction: column;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "main"
+            "sidebar"
+            "footer";
+        min-height: auto;
+    }
+
+    .dashboard-sidebar {
+        grid-row: 3;
+    }
+
+    .nav-menu {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .nav-item {
+        flex: 1;
+        justify-content: center;
+        padding: 15px 10px;
+        border-bottom: none;
+        border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-item:last-child {
+        border-right: none;
+    }
+
+    .nav-item.active {
+        border-left: none;
+        border-top: 4px solid #16a085;
+    }
+
+    .dashboard-main {
+        padding: 20px 15px;
+    }
+
+    .dashboard-main h2 {
+        font-size: 1.5rem;
+    }
+
+    .content-card {
+        min-width: 100%;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 5: Admin Panel Grid */
+/* ============================================ */
+
+.admin-panel-wrapper {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.admin-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Admin Panel Grid - Using grid-template-areas */
+.admin-panel {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "nav nav"
+        "sidebar content"
+        "footer footer";
+    min-height: 700px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Admin Navigation Bar */
+.admin-nav {
+    grid-area: nav;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex: 1;
+    justify-content: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.user-profile {
+    font-size: 1rem;
+    padding: 8px 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+}
+
+/* Admin Sidebar */
+.admin-sidebar {
+    grid-area: sidebar;
+    background-color: #2c3e50;
+    color: white;
+    padding: 25px;
+}
+
+.admin-sidebar h3 {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    border-bottom: 2px solid #34495e;
+    padding-bottom: 10px;
+}
+
+.sidebar-links {
+    list-style: none;
+}
+
+.sidebar-links li {
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #34495e;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sidebar-links li:hover {
+    background-color: #1abc9c;
+    transform: translateX(5px);
+}
+
+/* Admin Content Area */
+.admin-content {
+    grid-area: content;
+    padding: 30px;
+    background-color: #ecf0f1;
+}
+
+.admin-content h2 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 2rem;
+}
+
+/* Widgets Grid - Nested Grid */
+.widgets-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Widget Styles with Flexbox */
+.widget {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.widget:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.widget-icon {
+    font-size: 3rem;
+}
+
+.widget-info h3 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    color: #2c3e50;
+}
+
+.widget-info p {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+}
+
+/* Widget Color Variants */
+.widget-primary {
+    border-left: 5px solid #3498db;
+}
+
+.widget-success {
+    border-left: 5px solid #2ecc71;
+}
+
+.widget-warning {
+    border-left: 5px solid #f39c12;
+}
+
+.widget-info {
+    border-left: 5px solid #9b59b6;
+}
+
+/* Large Widgets - Span 2 Columns */
+.widget-large {
+    grid-column: span 2;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.widget-large h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.activity-list {
+    list-style: none;
+    width: 100%;
+}
+
+.activity-list li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #ecf0f1;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+.stats-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background-color: #ecf0f1;
+    border-radius: 5px;
+}
+
+.stat-label {
+    color: #7f8c8d;
+}
+
+.stat-value {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.1rem;
+}
+
+/* Admin Footer */
+.admin-footer {
+    grid-area: footer;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.admin-footer p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Responsive Admin Panel */
+
+/* Tablet View */
+@media (max-width: 992px) {
+    .admin-panel {
+        grid-template-columns: 200px 1fr;
+    }
+
+    .widgets-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+        padding: 6px 12px;
+    }
+
+    .admin-sidebar {
+        padding: 20px;
+    }
+
+    .sidebar-links li {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+}
+
+/* Mobile View - Sidebar Collapse */
+@media (max-width: 768px) {
+    .admin-panel {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "nav"
+            "content"
+            "footer";
+    }
+
+    /* Collapse/Hide sidebar on mobile */
+    .admin-sidebar {
+        display: none;
+    }
+
+    .admin-nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .nav-links li {
+        text-align: center;
+    }
+
+    .widgets-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .widget-large {
+        grid-column: span 1;
+    }
+
+    .admin-title {
+        font-size: 2rem;
+    }
+
+    .admin-content {
+        padding: 20px 15px;
+    }
+
+    .admin-content h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .widget {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .widget-icon {
+        font-size: 2.5rem;
+    }
+
+    .admin-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 6: E-Learning Course Layout */
+/* ============================================ */
+
+.elearning-wrapper {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    background-color: #f5f7fa;
+    border-radius: 10px;
+}
+
+.elearning-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Courses Grid - Using repeat(auto-fit, minmax()) */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Course Card */
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect to Highlight Selected Course */
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.course-card:hover .course-thumbnail {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Course Thumbnail */
+.course-thumbnail {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.course-emoji {
+    font-size: 5rem;
+}
+
+/* Course Details - Using Flexbox */
+.course-details {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.course-title {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin: 0;
+    font-weight: 600;
+}
+
+.course-desc {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Course Meta - Flexbox Layout */
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid #ecf0f1;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.course-duration,
+.course-level {
+    font-size: 0.85rem;
+    color: #95a5a6;
+}
+
+/* Progress Container - Nested Flexbox */
+.progress-container {
+    width: 100%;
+    height: 8px;
+    background-color: #ecf0f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+.progress-text {
+    font-size: 0.9rem;
+    color: #2c3e50;
+    font-weight: 600;
+    margin: 5px 0 0 0;
+    text-align: right;
+}
+
+/* Responsive E-Learning Layout */
+
+/* Tablet View */
+@media (max-width: 992px) {
+    .courses-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .elearning-title {
+        font-size: 2.2rem;
+    }
+
+    .course-thumbnail {
+        height: 150px;
+    }
+
+    .course-emoji {
+        font-size: 4rem;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .courses-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+    }
+
+    .elearning-wrapper {
+        padding: 30px 15px;
+    }
+
+    .elearning-title {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .course-title {
+        font-size: 1.2rem;
+    }
+
+    .course-details {
+        padding: 15px;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 480px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .elearning-title {
+        font-size: 1.8rem;
+    }
+
+    .course-thumbnail {
+        height: 140px;
+    }
+
+    .course-emoji {
+        font-size: 3.5rem;
+    }
+
+    .course-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 7: Real Estate Listings Grid */
+/* ============================================ */
+
+.realestate-wrapper {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+.realestate-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Listings Grid with grid-auto-rows */
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(420px, auto);
+    gap: 25px;
+}
+
+/* Listing Card */
+.listing-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.listing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Listing Image */
+.listing-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.property-icon {
+    font-size: 5rem;
+}
+
+.listing-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.listing-badge.sale {
+    background-color: #27ae60;
+}
+
+/* Listing Details */
+.listing-details {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.listing-price {
+    font-size: 2rem;
+    color: #27ae60;
+    font-weight: bold;
+    margin: 0;
+}
+
+.listing-title {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin: 0;
+    font-weight: 600;
+}
+
+.listing-location {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.listing-features {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    border-top: 1px solid #ecf0f1;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.listing-features span {
+    font-size: 0.9rem;
+    color: #95a5a6;
+}
+
+.listing-desc {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+}
+
+.btn-view {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.btn-view:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Large Listings - Span 2 Rows */
+.listing-featured {
+    grid-row: span 2;
+}
+
+.listing-large {
+    grid-row: span 2;
+}
+
+.listing-featured .listing-image,
+.listing-large .listing-image {
+    height: 300px;
+}
+
+/* Responsive Real Estate Grid */
+
+/* Tablet View */
+@media (max-width: 992px) {
+    .listings-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: minmax(400px, auto);
+        gap: 20px;
+    }
+
+    .realestate-title {
+        font-size: 2.2rem;
+    }
+
+    .listing-featured .listing-image,
+    .listing-large .listing-image {
+        height: 250px;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .listings-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 20px;
+    }
+
+    .realestate-wrapper {
+        padding: 30px 15px;
+    }
+
+    .realestate-title {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    /* Reset row spans on mobile */
+    .listing-featured,
+    .listing-large {
+        grid-row: span 1;
+    }
+
+    .listing-featured .listing-image,
+    .listing-large .listing-image {
+        height: 220px;
+    }
+
+    .property-icon {
+        font-size: 4rem;
+    }
+
+    .listing-price {
+        font-size: 1.7rem;
+    }
+
+    .listing-title {
+        font-size: 1.2rem;
+    }
+
+    .listing-features {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 480px) {
+    .realestate-title {
+        font-size: 1.8rem;
+    }
+
+    .listing-image {
+        height: 180px;
+    }
+
+    .listing-featured .listing-image,
+    .listing-large .listing-image {
+        height: 180px;
+    }
+
+    .property-icon {
+        font-size: 3.5rem;
+    }
+
+    .listing-details {
+        padding: 15px;
+    }
+
+    .btn-view {
+        width: 100%;
+    }
+}
+
+/* ============================================ */
+/* Mini Project 8: FAQ Section with Grid Layout */
+/* ============================================ */
+
+.faq-wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.faq-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.faq-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+
+/* FAQ Grid - Two Column Layout */
+.faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* FAQ Item */
+.faq-item {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #ecf0f1;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #667eea;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.1);
+}
+
+/* FAQ Question */
+.faq-question {
+    padding: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    user-select: none;
+    background-color: #f8f9fa;
+    transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #e9ecef;
+}
+
+.faq-question h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #2c3e50;
+    font-weight: 600;
+    flex: 1;
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    color: #667eea;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+/* FAQ Answer */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    background-color: white;
+}
+
+.faq-answer p {
+    margin: 0;
+    padding: 0 20px 20px 20px;
+    color: #7f8c8d;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* Active State */
+.faq-item.active {
+    border-color: #667eea;
+    background-color: white;
+}
+
+.faq-item.active .faq-question {
+    background-color: #667eea;
+}
+
+.faq-item.active .faq-question h3 {
+    color: white;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+    color: white;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+    padding-top: 20px;
+}
+
+/* Responsive FAQ Grid */
+
+/* Tablet View */
+@media (max-width: 992px) {
+    .faq-grid {
+        gap: 18px;
+    }
+
+    .faq-title {
+        font-size: 2.2rem;
+    }
+
+    .faq-question h3 {
+        font-size: 1rem;
+    }
+}
+
+/* Mobile View - Stack Vertically */
+@media (max-width: 768px) {
+    .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .faq-wrapper {
+        padding: 30px 15px;
+    }
+
+    .faq-title {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    .faq-subtitle {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+
+    .faq-question {
+        padding: 18px;
+    }
+
+    .faq-question h3 {
+        font-size: 1rem;
+    }
+
+    .faq-answer p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 480px) {
+    .faq-title {
+        font-size: 1.8rem;
+    }
+
+    .faq-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .faq-question {
+        padding: 15px;
+    }
+
+    .faq-question h3 {
+        font-size: 0.95rem;
+    }
+
+    .faq-icon {
+        font-size: 1.3rem;
+    }
+}

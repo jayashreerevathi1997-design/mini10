@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog - Grid Layout</title>
+    <link rel="stylesheet" href="mini10.css">
+</head>
+<body>
+    <!-- Mini Project 1: Blog Layout -->
+    <div class="container">
+        <header class="header">
+            <h1>My Blog</h1>
+        </header>
+
+        <main class="main">
+            <article class="article">
+                <h2>Article 1</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi.</p>
+            </article>
+
+            <article class="article">
+                <h2>Article 2</h2>
+                <p>Quisque ac justo et eros scelerisque laoreet. Fusce non neque id purus.</p>
+            </article>
+
+            <article class="article">
+                <h2>Article 3</h2>
+                <p>Aliquam erat volutpat. Vestibulum ante ipsum primis in faucibus orci luctus.</p>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Related content, categories, or advertisements can go here.</p>
+        </aside>
+    </div>
+
+    <!-- Mini Project 2: Product Showcase -->
+    <section class="product-showcase">
+        <h2 class="showcase-title">Product Showcase</h2>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <div class="placeholder-img">📱</div>
+                </div>
+                <h3 class="product-name">Smartphone</h3>
+                <p class="product-description">Latest model with advanced features</p>
+                <p class="product-price">$699.99</p>
+                <button class="btn-buy">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <div class="placeholder-img">💻</div>
+                </div>
+                <h3 class="product-name">Laptop</h3>
+                <p class="product-description">High-performance computing device</p>
+                <p class="product-price">$1,299.99</p>
+                <button class="btn-buy">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <div class="placeholder-img">🎧</div>
+                </div>
+                <h3 class="product-name">Headphones</h3>
+                <p class="product-description">Wireless noise-canceling audio</p>
+                <p class="product-price">$249.99</p>
+                <button class="btn-buy">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <div class="placeholder-img">⌚</div>
+                </div>
+                <h3 class="product-name">Smartwatch</h3>
+                <p class="product-description">Fitness tracking and notifications</p>
+                <p class="product-price">$399.99</p>
+                <button class="btn-buy">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <div class="placeholder-img">📷</div>
+                </div>
+                <h3 class="product-name">Camera</h3>
+                <p class="product-description">Professional photography equipment</p>
+                <p class="product-price">$1,899.99</p>
+                <button class="btn-buy">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <div class="placeholder-img">🖥️</div>
+                </div>
+                <h3 class="product-name">Monitor</h3>
+                <p class="product-description">4K ultra-wide display</p>
+                <p class="product-price">$599.99</p>
+                <button class="btn-buy">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini Project 3: Responsive Photo Gallery -->
+    <section class="photo-gallery">
+        <h2 class="gallery-title">Photo Gallery</h2>
+
+        <div class="gallery-grid">
+            <div class="gallery-item item-large">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <span class="photo-icon">🌆</span>
+                    <p class="photo-label">City View</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <span class="photo-icon">🌸</span>
+                    <p class="photo-label">Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <span class="photo-icon">🌊</span>
+                    <p class="photo-label">Ocean</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <span class="photo-icon">🌲</span>
+                    <p class="photo-label">Forest</p>
+                </div>
+            </div>
+
+            <div class="gallery-item item-wide">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <span class="photo-icon">🌅</span>
+                    <p class="photo-label">Sunset</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <span class="photo-icon">🏔️</span>
+                    <p class="photo-label">Mountain</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <span class="photo-icon">☁️</span>
+                    <p class="photo-label">Sky</p>
+                </div>
+            </div>
+
+            <div class="gallery-item item-tall">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                    <span class="photo-icon">🌺</span>
+                    <p class="photo-label">Flowers</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                    <span class="photo-icon">🏖️</span>
+                    <p class="photo-label">Beach</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="photo-placeholder" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">
+                    <span class="photo-icon">🌈</span>
+                    <p class="photo-label">Rainbow</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini Project 4: Dashboard Layout -->
+    <section class="dashboard-wrapper">
+        <h2 class="section-title">Dashboard Layout</h2>
+
+        <div class="dashboard">
+            <div class="dashboard-header">
+                <h1>Dashboard</h1>
+            </div>
+
+            <nav class="dashboard-sidebar">
+                <ul class="nav-menu">
+                    <li class="nav-item active">
+                        <span class="nav-icon">🏠</span>
+                        <span>Home</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">📊</span>
+                        <span>Reports</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">⚙️</span>
+                        <span>Settings</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <main class="dashboard-main">
+                <h2>Main Content</h2>
+                <div class="content-cards">
+                    <div class="content-card">
+                        <h3>Card 1</h3>
+                    </div>
+                    <div class="content-card">
+                        <h3>Card 2</h3>
+                    </div>
+                    <div class="content-card">
+                        <h3>Card 3</h3>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="dashboard-footer">
+                <p>&copy; 2025 Dashboard Inc.</p>
+            </footer>
+        </div>
+    </section>
+
+    <!-- Mini Project 5: Admin Panel Grid -->
+    <section class="admin-panel-wrapper">
+        <h2 class="admin-title">Admin Panel Grid</h2>
+
+        <div class="admin-panel">
+            <nav class="admin-nav">
+                <div class="logo">🔷 Admin Panel</div>
+                <ul class="nav-links">
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#">Users</a></li>
+                    <li><a href="#">Analytics</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+                <div class="user-profile">
+                    <span>👤 Admin</span>
+                </div>
+            </nav>
+
+            <aside class="admin-sidebar">
+                <h3>Quick Links</h3>
+                <ul class="sidebar-links">
+                    <li>📈 Statistics</li>
+                    <li>👥 User Management</li>
+                    <li>📧 Messages</li>
+                    <li>🔔 Notifications</li>
+                    <li>⚙️ System Settings</li>
+                </ul>
+            </aside>
+
+            <main class="admin-content">
+                <h2>Dashboard Overview</h2>
+
+                <div class="widgets-grid">
+                    <div class="widget widget-primary">
+                        <div class="widget-icon">👥</div>
+                        <div class="widget-info">
+                            <h3>1,234</h3>
+                            <p>Total Users</p>
+                        </div>
+                    </div>
+
+                    <div class="widget widget-success">
+                        <div class="widget-icon">📦</div>
+                        <div class="widget-info">
+                            <h3>567</h3>
+                            <p>Orders</p>
+                        </div>
+                    </div>
+
+                    <div class="widget widget-warning">
+                        <div class="widget-icon">💰</div>
+                        <div class="widget-info">
+                            <h3>$12,345</h3>
+                            <p>Revenue</p>
+                        </div>
+                    </div>
+
+                    <div class="widget widget-info">
+                        <div class="widget-icon">📊</div>
+                        <div class="widget-info">
+                            <h3>89%</h3>
+                            <p>Performance</p>
+                        </div>
+                    </div>
+
+                    <div class="widget widget-large">
+                        <h3>Recent Activity</h3>
+                        <ul class="activity-list">
+                            <li>✓ User registration completed</li>
+                            <li>✓ New order placed</li>
+                            <li>⚠ System backup required</li>
+                            <li>✓ Payment processed</li>
+                        </ul>
+                    </div>
+
+                    <div class="widget widget-large">
+                        <h3>Quick Stats</h3>
+                        <div class="stats-content">
+                            <div class="stat-item">
+                                <span class="stat-label">Active Sessions</span>
+                                <span class="stat-value">145</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Pending Tasks</span>
+                                <span class="stat-value">23</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Server Load</span>
+                                <span class="stat-value">67%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="admin-footer">
+                <p>&copy; 2025 Admin Panel. All rights reserved.</p>
+            </footer>
+        </div>
+    </section>
+
+    <!-- Mini Project 6: E-Learning Course Layout -->
+    <section class="elearning-wrapper">
+        <h2 class="elearning-title">E-Learning Course Layout</h2>
+
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">💻</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Web Development</h3>
+                    <p class="course-desc">Master HTML, CSS, and JavaScript</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 12 hours</span>
+                        <span class="course-level">🎯 Beginner</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 75%;"></div>
+                    </div>
+                    <p class="progress-text">75% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">🎨</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">UI/UX Design</h3>
+                    <p class="course-desc">Design beautiful user interfaces</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 8 hours</span>
+                        <span class="course-level">🎯 Intermediate</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 45%;"></div>
+                    </div>
+                    <p class="progress-text">45% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">🐍</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Python Programming</h3>
+                    <p class="course-desc">Learn Python from scratch</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 15 hours</span>
+                        <span class="course-level">🎯 Beginner</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                    <p class="progress-text">90% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">📊</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Data Science</h3>
+                    <p class="course-desc">Analyze data and build models</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 20 hours</span>
+                        <span class="course-level">🎯 Advanced</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 30%;"></div>
+                    </div>
+                    <p class="progress-text">30% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">📱</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Mobile App Dev</h3>
+                    <p class="course-desc">Build iOS and Android apps</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 18 hours</span>
+                        <span class="course-level">🎯 Intermediate</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 60%;"></div>
+                    </div>
+                    <p class="progress-text">60% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">🤖</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Machine Learning</h3>
+                    <p class="course-desc">AI and ML fundamentals</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 25 hours</span>
+                        <span class="course-level">🎯 Advanced</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 15%;"></div>
+                    </div>
+                    <p class="progress-text">15% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">☁️</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Cloud Computing</h3>
+                    <p class="course-desc">AWS, Azure, and Google Cloud</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 14 hours</span>
+                        <span class="course-level">🎯 Intermediate</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 50%;"></div>
+                    </div>
+                    <p class="progress-text">50% Complete</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-thumbnail">
+                    <span class="course-emoji">🔒</span>
+                </div>
+                <div class="course-details">
+                    <h3 class="course-title">Cybersecurity</h3>
+                    <p class="course-desc">Protect systems and networks</p>
+                    <div class="course-meta">
+                        <span class="course-duration">⏱️ 16 hours</span>
+                        <span class="course-level">🎯 Advanced</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 20%;"></div>
+                    </div>
+                    <p class="progress-text">20% Complete</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini Project 7: Real Estate Listings Grid -->
+    <section class="realestate-wrapper">
+        <h2 class="realestate-title">Real Estate Listings Grid</h2>
+
+        <div class="listings-grid">
+            <div class="listing-card listing-featured">
+                <div class="listing-image">
+                    <span class="listing-badge">Featured</span>
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="property-icon">🏡</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$850,000</h3>
+                    <h4 class="listing-title">Modern Family Home</h4>
+                    <p class="listing-location">📍 123 Oak Street, Beverly Hills, CA</p>
+                    <div class="listing-features">
+                        <span>🛏️ 4 Beds</span>
+                        <span>🛁 3 Baths</span>
+                        <span>📏 2,500 sqft</span>
+                    </div>
+                    <p class="listing-desc">Beautiful modern home with spacious layout, updated kitchen, and stunning garden views.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="property-icon">🏢</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$1,200,000</h3>
+                    <h4 class="listing-title">Luxury Penthouse</h4>
+                    <p class="listing-location">📍 456 Sky Tower, Manhattan, NY</p>
+                    <div class="listing-features">
+                        <span>🛏️ 3 Beds</span>
+                        <span>🛁 2 Baths</span>
+                        <span>📏 1,800 sqft</span>
+                    </div>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="property-icon">🏖️</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$650,000</h3>
+                    <h4 class="listing-title">Beach House</h4>
+                    <p class="listing-location">📍 789 Ocean Drive, Miami, FL</p>
+                    <div class="listing-features">
+                        <span>🛏️ 3 Beds</span>
+                        <span>🛁 2 Baths</span>
+                        <span>📏 1,600 sqft</span>
+                    </div>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+
+            <div class="listing-card listing-large">
+                <div class="listing-image">
+                    <span class="listing-badge sale">For Sale</span>
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span class="property-icon">🏰</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$2,500,000</h3>
+                    <h4 class="listing-title">Historic Estate</h4>
+                    <p class="listing-location">📍 321 Heritage Lane, Charleston, SC</p>
+                    <div class="listing-features">
+                        <span>🛏️ 6 Beds</span>
+                        <span>🛁 5 Baths</span>
+                        <span>📏 5,000 sqft</span>
+                    </div>
+                    <p class="listing-desc">Magnificent historic estate with original architecture, sprawling grounds, and luxury amenities throughout.</p>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="property-icon">🏠</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$425,000</h3>
+                    <h4 class="listing-title">Cozy Cottage</h4>
+                    <p class="listing-location">📍 555 Maple Street, Portland, OR</p>
+                    <div class="listing-features">
+                        <span>🛏️ 2 Beds</span>
+                        <span>🛁 1 Bath</span>
+                        <span>📏 1,200 sqft</span>
+                    </div>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <span class="property-icon">🏘️</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$550,000</h3>
+                    <h4 class="listing-title">Suburban Villa</h4>
+                    <p class="listing-location">📍 888 Park Avenue, Austin, TX</p>
+                    <div class="listing-features">
+                        <span>🛏️ 4 Beds</span>
+                        <span>🛁 2 Baths</span>
+                        <span>📏 2,200 sqft</span>
+                    </div>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="property-icon">🌳</span>
+                    </div>
+                </div>
+                <div class="listing-details">
+                    <h3 class="listing-price">$780,000</h3>
+                    <h4 class="listing-title">Mountain Retreat</h4>
+                    <p class="listing-location">📍 999 Alpine Road, Denver, CO</p>
+                    <div class="listing-features">
+                        <span>🛏️ 3 Beds</span>
+                        <span>🛁 2 Baths</span>
+                        <span>📏 1,900 sqft</span>
+                    </div>
+                    <button class="btn-view">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini Project 8: FAQ Section with Grid Layout -->
+    <section class="faq-wrapper">
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+        <p class="faq-subtitle">Find answers to common questions about our services</p>
+
+        <div class="faq-grid">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What services do you offer?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We offer a wide range of web development, design, and digital marketing services including responsive website design, e-commerce solutions, SEO optimization, and custom application development.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How long does a typical project take?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Project timelines vary based on scope and complexity. A simple website typically takes 2-4 weeks, while more complex applications may take 2-3 months. We provide detailed timelines during consultation.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What is your pricing structure?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Our pricing is project-based and depends on requirements, features, and timeline. We offer flexible payment plans and provide detailed quotes after understanding your needs. Contact us for a free consultation.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you provide ongoing support?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we offer comprehensive maintenance and support packages including regular updates, security monitoring, bug fixes, and technical assistance. Support plans can be customized to your needs.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Can you work with existing websites?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Absolutely! We can redesign, optimize, or add new features to existing websites. We work with all major platforms and technologies to improve performance and user experience.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What technologies do you use?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We use modern technologies including HTML5, CSS3, JavaScript, React, Node.js, Python, and various CMS platforms like WordPress. We choose the best tech stack for each project's requirements.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you offer mobile app development?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we develop native and cross-platform mobile applications for iOS and Android. We use frameworks like React Native and Flutter to create efficient, high-performance apps.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How do I get started?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Getting started is easy! Simply contact us through our website, email, or phone. We'll schedule a free consultation to discuss your project, goals, and requirements, then provide a detailed proposal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // FAQ Toggle Functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const isActive = faqItem.classList.contains('active');
+
+                // Close all FAQs
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Open clicked FAQ if it wasn't active
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
